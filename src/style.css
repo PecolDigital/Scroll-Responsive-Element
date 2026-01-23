@@ -31,13 +31,8 @@
    BODY
 ========================= */
 body {
-  font-family: var(--font-main);
-  background-color: var(--bg);
-  color: var(--text);
-  line-height: 1.6;
-  font-size: 16px;
-  min-height: 100vh;
-  -webkit-font-smoothing: antialiased;
+background-color: black;
+height: 10000vh;
 }
 
 /* =========================
@@ -157,4 +152,12 @@ img {
 
 .hidden {
   display: none;
+}
+div {
+ 
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  
 }
